@@ -3,7 +3,7 @@
 Данный проект является логическим продолжением экосистемы **LearnSpace**. Это интерактивная панель управления учебными курсами, созданная с использованием современного стека фронтенд-разработки.
 
 ## Ссылка на опубликованный проект:
-### [Открыть LearnSpace Dashboard](https://stepanlovyagin.github.io/my-app/)
+### Открыть LearnSpace Dashboard (https://stepanlovyagin.github.io/my-app/)
 
 ---
 
